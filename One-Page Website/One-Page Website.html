@@ -1,15 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
-	<head>
-        <meta charset="utf-8">
-        <title>The Space Tour | Resort</title>
-    </head>
-    <body>
+<head>
+    <meta charset="utf-8">
+    <title>The Space Tour | Resort</title>
+    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="">
+</head>
+<body>
 
     <!--NAV-->
-    <div>
-        <div>
-            <ul>
+    <div class="wrap">
+        <div class="menu-container">
+            <ul class="menu">
                 <a href="#home"><li>HOME</li></a>
                 <a href="#pictures"><li>GALLERY</li></a>
                 <a href="#contact"><li>RESERVATIONS</li></a>
@@ -19,24 +21,24 @@
 
     <!--HOME-->
     <div id="home">
-        <div>
-            <div>
-                <span>The Space Tour</span>
+        <div class="container">
+            <div class="text-center">
+                <span class="head-main">The Space Tour</span>
             </div>
         </div>
     </div>
 
     <!--GALLERY-->
-    <section>
-        <div id="pictures">
+    <section id="pictures">
+        <div class="container">
             <h1>Gallery</h1>
-            <div>
+            <div class="flex-container">
 
                 <!--THUMBNAIL 1-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_1.png" alt="Image of the solar system">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
@@ -44,10 +46,10 @@
                 </div>
 
                 <!--THUMBNAIL 2-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_2.png" alt="Image of planet with rings">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
@@ -55,10 +57,10 @@
                 </div>
 
                 <!--THUMBNAIL 3-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_3.png" alt="Image of the galaxy">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
@@ -66,10 +68,10 @@
                 </div>
 
                 <!--THUMBNAIL 4-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_4.png" alt="Image of space war">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
@@ -77,10 +79,10 @@
                 </div>
 
                 <!--THUMBNAIL 5-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_5.png" alt="Image of planets">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
@@ -88,10 +90,10 @@
                 </div>
 
                 <!--THUMBNAIL 6-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_6.png" alt="Image of planets and mountains">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
@@ -99,10 +101,10 @@
                 </div>
  
                 <!--THUMBNAIL 7-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_7.png" alt="Another space war image">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
@@ -110,10 +112,10 @@
                 </div>
 
                 <!--THUMBNAIL 8-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_8.png" alt="Image of planet and sun">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
@@ -121,44 +123,49 @@
                 </div>
 
                 <!--THUMBNAIL 9-->
-                <div>
-                    <div>
+                <div class="thumbnail-container">
+                    <div class="thumbnail">
                         <img src="./Images/thumb/thumbnail_9.png" alt="Image of Earth rising">
-                        <div>
+                        <div class="thumbnail-overlay">
                             <h3>Click to Enlarge</h3>
                             <p>We have several space launches departing soon, book your space flight today!</p>
                         </div>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
 
     <!--RESERVATION-->
-    <section>
-        <div id="contact">
-            <div>
-                <h1>Reservations</h1>
-                <div>
-                    <h2><span>Your adventure is just around the moon.</span>
-                        <br>Reserve your space flight today!
+    <section id="contact">
+        <div class="container">
+            <div class="heading-padding">
+                <h1 class="heading-padding">Reservations</h1>
+                <div class="reservation">
+                    <h2>
+                        <span>Your adventure is just around the moon.</span>
+                        <br/>Reserve your space flight today!
                     </h2>
-                <p>Please provide us with your contact information.</p>
-                    <div>
+                <p class="rsvp-text">
+                    Please provide us with your contact information.
+                </p>
+                    <div class="form-rsvp">
                         <form action="" method="post">
-                            <input class="rsvp" type="text" value="First Name:">
-                            <input class="rsvp" type="text" value="Last Name:">
-                            <input class="rsvp" type="text" value="Email:">
-                            <input class="rsvp" type="text" value="Phone Number:">
+                            <input class="rsvp" type="text" value="" placeholder="First Name:">
+                            <input class="rsvp" type="text" value="" placeholder="Last Name:">
+                            <input class="rsvp" type="text" value="" placeholder="Email:">
+                            <input class="rsvp" type="text" value="" placeholder="Phone Number:">
                             <div class="form-spacer">
                                 <label class="terms">Terms and Conditions</label>
                             </div>
-                            <div>
+                            <div class="submit">
                                 <input type="submit" value="Submit">
                             </div>
                         </form>
                     </div>
                 </div>
+
             </div>
         </div>
     </section>
@@ -167,5 +174,5 @@
     <div id="footer">
         www.spacestour.com.ng &nbsp;|&nbsp; © 2026
     </div>
-	</body>
-	</html>
+</body>
+</html>
